@@ -1,0 +1,148 @@
+package com.ohse.OSHapp.model;
+
+import com.ohse.OSHapp.model.medicaldocument.*;
+import lombok.Data;
+
+import java.util.Date;
+import java.util.LinkedHashSet;
+import java.util.Set;
+
+@Data
+public class MedicalDocumentResponseDTO {
+    private int id;
+    private String firstName;
+    private String lastName;
+    private String gender;
+    private String birthLocation;
+    private Date birthDate;
+    private String jobTitle;
+    private String registrationNumber;
+    private String congenitalDisorders;
+    private String diseases;
+    private String surgicalInterventions;
+    private String workAccidents;
+    private String otherAccidents;
+    private String nonCompensableOccupationalDiseases;
+    private String compensableOccupationalDiseases;
+    private String poisoningOtherThanOccupationalPoisonings;
+    private String ascendantsHistory;
+    private String spouseHistory;
+    private String childrenHistory;
+    private String collateralsHistory;
+    private Date medicalExaminationDate;
+    private String doctor;
+    private String teeth;
+    private String integuments;
+    private float height;
+    private float weight;
+    private String leftEarHearing;
+    private String rightEarHearing;
+    private String leftEyeFarVision;
+    private String rightEyeFarVision;
+    private String leftEyeNearVision;
+    private String rightEyeNearVision;
+    private String musculoskeletalSystem;
+    private RespiratorySystem respiratorySystem;
+    private CirculatorySystem circulatorySystem;
+    private String spleen;
+    private String lymphNodes;
+    private String endocrinesGlands;
+    private String neuropsyche;
+    private String tremor;
+    private String balance;
+    private String tendons;
+    private String eyepieces;
+    private String contagiousDiseases;
+    private String serologicalReactions;
+    private Set<SpecialExamination> specialExaminations;
+    private Set<Vaccination> vaccinations;
+    private String radiologicalExamination;
+    private String workAbility;
+    private String subjectPresenting;
+    private String medicalConclusions;
+    private String doctorObservations;
+    private String bloodType;
+    private String bloodSign;
+    private Set<WorkHistory> workHistory;
+    private AbdomenDetails abdomenDetails;
+    private GenitourinarySystemDetails genitourinarySystemDetails;
+    private Set<AdditionalFile> additionalFiles;
+    private String identityNumber;
+    private String phone;
+    private String familyHistoryNote;
+    private Date entryDateToCompany;
+    private WorkRecord workRecord;
+
+    public static MedicalDocumentResponseDTO fromEntity(MedicalDocument doc) {
+        MedicalDocumentResponseDTO dto = new MedicalDocumentResponseDTO();
+        dto.setId(doc.getId());
+        dto.setFirstName(doc.getFirstName());
+        dto.setLastName(doc.getLastName());
+        dto.setGender(doc.getGender());
+        dto.setBirthLocation(doc.getBirthLocation());
+        dto.setBirthDate(doc.getBirthDate());
+        dto.setJobTitle(doc.getJobTitle());
+        dto.setRegistrationNumber(doc.getRegistrationNumber());
+        dto.setCongenitalDisorders(doc.getCongenitalDisorders());
+        dto.setDiseases(doc.getDiseases());
+        dto.setSurgicalInterventions(doc.getSurgicalInterventions());
+        dto.setWorkAccidents(doc.getWorkAccidents());
+        dto.setOtherAccidents(doc.getOtherAccidents());
+        dto.setNonCompensableOccupationalDiseases(doc.getNonCompensableOccupationalDiseases());
+        dto.setCompensableOccupationalDiseases(doc.getCompensableOccupationalDiseases());
+        dto.setPoisoningOtherThanOccupationalPoisonings(doc.getPoisoningOtherThanOccupationalPoisonings());
+        dto.setAscendantsHistory(doc.getAscendantsHistory());
+        dto.setSpouseHistory(doc.getSpouseHistory());
+        dto.setChildrenHistory(doc.getChildrenHistory());
+        dto.setCollateralsHistory(doc.getCollateralsHistory());
+        dto.setMedicalExaminationDate(doc.getMedicalExaminationDate());
+        dto.setDoctor(doc.getDoctor());
+        dto.setTeeth(doc.getTeeth());
+        dto.setInteguments(doc.getInteguments());
+        dto.setHeight(doc.getHeight());
+        dto.setWeight(doc.getWeight());
+        dto.setLeftEarHearing(doc.getLeftEarHearing());
+        dto.setRightEarHearing(doc.getRightEarHearing());
+        dto.setLeftEyeFarVision(doc.getLeftEyeFarVision());
+        dto.setRightEyeFarVision(doc.getRightEyeFarVision());
+        dto.setLeftEyeNearVision(doc.getLeftEyeNearVision());
+        dto.setRightEyeNearVision(doc.getRightEyeNearVision());
+        dto.setMusculoskeletalSystem(doc.getMusculoskeletalSystem());
+        dto.setRespiratorySystem(doc.getRespiratorySystem());
+        dto.setCirculatorySystem(doc.getCirculatorySystem());
+        dto.setSpleen(doc.getSpleen());
+        dto.setLymphNodes(doc.getLymphNodes());
+        dto.setEndocrinesGlands(doc.getEndocrinesGlands());
+        dto.setNeuropsyche(doc.getNeuropsyche());
+        dto.setTremor(doc.getTremor());
+        dto.setBalance(doc.getBalance());
+        dto.setTendons(doc.getTendons());
+        dto.setEyepieces(doc.getEyepieces());
+        dto.setContagiousDiseases(doc.getContagiousDiseases());
+        dto.setSerologicalReactions(doc.getSerologicalReactions());
+        dto.setSpecialExaminations(copySet(doc.getSpecialExaminations()));
+        dto.setVaccinations(copySet(doc.getVaccinations()));
+        dto.setRadiologicalExamination(doc.getRadiologicalExamination());
+        dto.setWorkAbility(doc.getWorkAbility());
+        dto.setSubjectPresenting(doc.getSubjectPresenting());
+        dto.setMedicalConclusions(doc.getMedicalConclusions());
+        dto.setDoctorObservations(doc.getDoctorObservations());
+        dto.setBloodType(doc.getBloodType());
+        dto.setBloodSign(doc.getBloodSign());
+        dto.setWorkHistory(copySet(doc.getWorkHistory()));
+        dto.setAbdomenDetails(doc.getAbdomenDetails());
+        dto.setGenitourinarySystemDetails(doc.getGenitourinarySystemDetails());
+        dto.setAdditionalFiles(copySet(doc.getAdditionalFiles()));
+        dto.setIdentityNumber(doc.getIdentityNumber());
+        dto.setPhone(doc.getPhone());
+        dto.setFamilyHistoryNote(doc.getFamilyHistoryNote());
+        dto.setEntryDateToCompany(doc.getEntryDateToCompany());
+        dto.setWorkRecord(doc.getWorkRecord());
+        return dto;
+    }
+
+    private static <T> Set<T> copySet(Set<T> source) {
+        if (source == null) return null;
+        return new LinkedHashSet<>(source); // detach from Hibernate persistent collection
+    }
+}

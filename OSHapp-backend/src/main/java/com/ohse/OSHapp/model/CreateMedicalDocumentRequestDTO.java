@@ -1,0 +1,73 @@
+package com.ohse.OSHapp.model;
+
+import com.ohse.OSHapp.model.medicaldocument.*;
+import lombok.Data;
+
+import java.util.Date;
+import java.util.Set;
+
+@Data
+public class CreateMedicalDocumentRequestDTO {
+    private String firstName;
+    private String lastName;
+    private String gender;
+    private String birthLocation;
+    private Date birthDate;
+    private String jobTitle;
+    private String registrationNumber;
+    private String congenitalDisorders;
+    private String diseases;
+    private String surgicalInterventions;
+    private String workAccidents;
+    private String otherAccidents;
+    private String nonCompensableOccupationalDiseases;
+    private String compensableOccupationalDiseases;
+    private String poisoningOtherThanOccupationalPoisonings;
+    private String ascendantsHistory;
+    private String spouseHistory;
+    private String childrenHistory;
+    private String collateralsHistory;
+    private Date medicalExaminationDate;
+    private String doctor;
+    private String teeth;
+    private String integuments;
+    private float height;
+    private float weight;
+    private String leftEarHearing;
+    private String rightEarHearing;
+    private String leftEyeFarVision;
+    private String rightEyeFarVision;
+    private String leftEyeNearVision;
+    private String rightEyeNearVision;
+    private String musculoskeletalSystem;
+    private RespiratorySystem respiratorySystem;
+    private CirculatorySystem circulatorySystem;
+    private String spleen;
+    private String lymphNodes;
+    private String endocrinesGlands;
+    private String neuropsyche;
+    private String tremor;
+    private String balance;
+    private String tendons;
+    private String eyepieces;
+    private String contagiousDiseases;
+    private String serologicalReactions;
+    private Set<SpecialExamination> specialExaminations;
+    private Set<Vaccination> vaccinations;
+    private String radiologicalExamination;
+    private String workAbility;
+    private String subjectPresenting;
+    private String medicalConclusions;
+    private String doctorObservations;
+    private String bloodType;
+    private String bloodSign;
+    private Set<WorkHistory> workHistory;
+    private AbdomenDetails abdomenDetails;
+    private GenitourinarySystemDetails genitourinarySystemDetails;
+    private Set<AdditionalFile> additionalFiles;
+    private String identityNumber;
+    private String phone;
+    private String familyHistoryNote;
+    private Date entryDateToCompany;
+    private WorkRecord workRecord;
+}

@@ -1,0 +1,61 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5433/oshapp
+    username: oshapp
+    password: oshapp
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate.format_sql: true
+    open-in-view: false
+
+  # MongoDB Configuration pour certificats médicaux
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: oshapp_certificates
+
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:8080/realms/oshapp
+          jwk-set-uri: http://localhost:8080/realms/oshapp/protocol/openid-connect/certs
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: badrcheouai48@gmail.com 
+    password: dxph mfrk jjsh zbms      
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+    protocol: smtp
+
+server:
+  port: 8081
+
+logging:
+  level:
+    org.springframework.security: DEBUG
+
+# Keycloak Configuration
+keycloak:
+  auth-server-url: http://localhost:8080
+  realm: oshapp
+  resource: oshapp-backend
+  admin:
+    username: admin
+    password: admin
+
+jwt:
+  auth:
+    converter:
+      principle-attribute: preferred_username
+      resource-id: oshapp-backend

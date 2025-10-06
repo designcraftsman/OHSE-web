@@ -1,0 +1,134 @@
+{
+  "users": [
+    {
+      "username": "oussama",
+      "enabled": true,
+      "firstName": "Oussama",
+      "lastName": "Fayz",
+      "email": "oussama.fayz@example.com",
+      "emailVerified": true,
+      "credentials": [
+        { "type": "password", "value": "oussama123", "temporary": false }
+      ],
+      "realmRoles": [ "SALARIE" ],
+      "clientRoles": { "oshapp-backend": [ "SALARIE" ] }
+    },
+    {
+      "username": "fatima",
+      "enabled": true,
+      "firstName": "Fatima",
+      "lastName": "Zahra",
+      "email": "fatima.zahra@example.com",
+      "emailVerified": true,
+      "credentials": [
+        { "type": "password", "value": "fatima123", "temporary": false }
+      ],
+      "realmRoles": [ "SALARIE" ],
+      "clientRoles": { "oshapp-backend": [ "SALARIE" ] }
+    },
+    {
+      "username": "youssef",
+      "enabled": true,
+      "firstName": "Youssef",
+      "lastName": "El Idrissi",
+      "email": "youssef.elidrissi@example.com",
+      "emailVerified": true,
+      "credentials": [
+        { "type": "password", "value": "youssef123", "temporary": false }
+      ],
+      "realmRoles": [ "SALARIE" ],
+      "clientRoles": { "oshapp-backend": [ "SALARIE" ] }
+    },
+    {
+      "username": "amina",
+      "enabled": true,
+      "firstName": "Amina",
+      "lastName": "Bouhaddou",
+      "email": "amina.bouhaddou@example.com",
+      "emailVerified": true,
+      "credentials": [
+        { "type": "password", "value": "amina123", "temporary": false }
+      ],
+      "realmRoles": [ "SALARIE" ],
+      "clientRoles": { "oshapp-backend": [ "SALARIE" ] }
+    },
+    {
+      "username": "mehdi",
+      "enabled": true,
+      "firstName": "Mehdi",
+      "lastName": "El Fassi",
+      "email": "mehdi.elfassi@example.com",
+      "emailVerified": true,
+      "credentials": [
+        { "type": "password", "value": "mehdi123", "temporary": false }
+      ],
+      "realmRoles": [ "SALARIE" ],
+      "clientRoles": { "oshapp-backend": [ "SALARIE" ] }
+    },
+    {
+      "username": "kawtar",
+      "enabled": true,
+      "firstName": "Kawtar",
+      "lastName": "Rifi",
+      "email": "kawtar.rifi@example.com",
+      "emailVerified": true,
+      "credentials": [
+        { "type": "password", "value": "kawtar123", "temporary": false }
+      ],
+      "realmRoles": [ "SALARIE" ],
+      "clientRoles": { "oshapp-backend": [ "SALARIE" ] }
+    },
+    {
+      "username": "adil",
+      "enabled": true,
+      "firstName": "Adil",
+      "lastName": "Chakiri",
+      "email": "adil.chakiri@example.com",
+      "emailVerified": true,
+      "credentials": [
+        { "type": "password", "value": "adil123", "temporary": false }
+      ],
+      "realmRoles": [ "SALARIE" ],
+      "clientRoles": { "oshapp-backend": [ "SALARIE" ] }
+    },
+    {
+      "username": "salma",
+      "enabled": true,
+      "firstName": "Salma",
+      "lastName": "El Amrani",
+      "email": "salma.elamrani@example.com",
+      "emailVerified": true,
+      "credentials": [
+        { "type": "password", "value": "salma123", "temporary": false }
+      ],
+      "realmRoles": [ "SALARIE" ],
+      "clientRoles": { "oshapp-backend": [ "SALARIE" ] }
+    },
+    {
+      "username": "hamza",
+      "enabled": true,
+      "firstName": "Hamza",
+      "lastName": "Bennis",
+      "email": "hamza.bennis@example.com",
+      "emailVerified": true,
+      "credentials": [
+        { "type": "password", "value": "hamza123", "temporary": false }
+      ],
+      "realmRoles": [ "SALARIE" ],
+      "clientRoles": { "oshapp-backend": [ "SALARIE" ] }
+    },
+    {
+      "username": "laila",
+      "enabled": true,
+      "firstName": "Laila",
+      "lastName": "El Ouardi",
+      "email": "laila.elouardi@example.com",
+      "emailVerified": true,
+      "credentials": [
+        { "type": "password", "value": "laila123", "temporary": false }
+      ],
+      "realmRoles": [ "SALARIE" ],
+      "clientRoles": { "oshapp-backend": [ "SALARIE" ] }
+    }
+  ]
+}
